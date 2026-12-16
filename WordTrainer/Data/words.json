@@ -1,0 +1,212 @@
+[
+  {
+    "Foreign": "cat",
+    "Translation": "кошка",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "dog",
+    "Translation": "собака",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "horse",
+    "Translation": "лошадь",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "cow",
+    "Translation": "корова",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "bird",
+    "Translation": "птица",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "fish",
+    "Translation": "рыба",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "rabbit",
+    "Translation": "кролик",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "bear",
+    "Translation": "медведь",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "wolf",
+    "Translation": "волк",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "fox",
+    "Translation": "лиса",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "mouse",
+    "Translation": "мышь",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "lion",
+    "Translation": "лев",
+    "Category": "Животные"
+  },
+  {
+    "Foreign": "apple",
+    "Translation": "яблоко",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "pear",
+    "Translation": "груша",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "banana",
+    "Translation": "банан",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "orange",
+    "Translation": "апельсин",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "grape",
+    "Translation": "виноград",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "lemon",
+    "Translation": "лимон",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "peach",
+    "Translation": "персик",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "plum",
+    "Translation": "слива",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "cherry",
+    "Translation": "вишня",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "pineapple",
+    "Translation": "ананас",
+    "Category": "Фрукты"
+  },
+  {
+    "Foreign": "run",
+    "Translation": "бежать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "read",
+    "Translation": "читать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "write",
+    "Translation": "писать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "swim",
+    "Translation": "плавать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "sleep",
+    "Translation": "спать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "eat",
+    "Translation": "есть",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "drink",
+    "Translation": "пить",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "sing",
+    "Translation": "петь",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "go",
+    "Translation": "идти",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "speak",
+    "Translation": "говорить",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "listen",
+    "Translation": "слушать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "buy",
+    "Translation": "покупать",
+    "Category": "Глаголы"
+  },
+  {
+    "Foreign": "red",
+    "Translation": "красный",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "blue",
+    "Translation": "синий",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "green",
+    "Translation": "зелёный",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "yellow",
+    "Translation": "жёлтый",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "black",
+    "Translation": "чёрный",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "white",
+    "Translation": "белый",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "orange",
+    "Translation": "оранжевый",
+    "Category": "Цвета"
+  },
+  {
+    "Foreign": "purple",
+    "Translation": "фиолетовый",
+    "Category": "Цвета"
+  }
+]
